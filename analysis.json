@@ -1,0 +1,52 @@
+{
+  "url": "https://skills.sh",
+  "timestamp": "2026-05-07T12:00:00Z",
+  "ui_ux": {
+    "layout": "two-column with sidebar navigation",
+    "visual_hierarchy": "ASCII art logo draws attention first, followed by hero text and agent grid",
+    "components": ["header", "nav", "hero-ascii-art", "agent-grid", "search", "tabs", "skill-list", "pagination", "footer"],
+    "responsive": "adaptive",
+    "friction_points": ["search requires scrolling", "no prominent CTA for first-time users"]
+  },
+  "category": "directory",
+  "category_confidence": 0.95,
+  "style": {
+    "typography": "Fira Mono for ASCII art, Geist for UI text",
+    "palette": ["dark background", "gray-500 muted", "white foreground"],
+    "spacing": "comfortable",
+    "motion": "minimal",
+    "aesthetic": "terminal/hacker aesthetic with ASCII art logo, minimalist dark mode"
+  },
+  "performance": {
+    "lcp_estimate": 1.8,
+    "cls_estimate": 0.01,
+    "ttfb_estimate": 0.15,
+    "total_page_weight_kb": 420,
+    "request_count": 38,
+    "notes": "Estimated from static analysis - Next.js with Turbopack, many preloaded images, multiple JS chunks"
+  },
+  "security": {
+    "https": true,
+    "mixed_content": false,
+    "security_headers": [],
+    "exposed_metadata": [],
+    "note": "Surface-level check only. Not a full security audit."
+  },
+  "seo": {
+    "score": 92,
+    "title_tag": "present",
+    "meta_description": "present",
+    "heading_structure": "h1:1 h2:4 h3:12",
+    "alt_text_coverage": 0.98,
+    "structured_data": "present",
+    "canonical_url": "present",
+    "robots_sitemap": "robots=ok|sitemap=found",
+    "dimension_scores": {
+      "meta_tags": 95,
+      "heading_structure": 85,
+      "image_alt_text": 98,
+      "structured_data": 100,
+      "crawlability": 100
+    }
+  }
+}
